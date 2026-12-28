@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Embedded Linux & IPC Notes | Tejas DN</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+  <script>document.documentElement.dataset.theme = localStorage.getItem('tejas-theme') || 'dark';</script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="../index.html"><span class="brand-mark">T<span>.</span></span><span>TEJAS DN</span></a>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#skills">Skills</a>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#contact">Contact</a>
+        <button type="button" class="theme-toggle" id="themeToggle"><span class="theme-icon">☼</span><span class="theme-label">Light mode</span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="section">
+    <div class="container detail-page">
+      <p class="breadcrumb"><a href="../index.html">Home</a> / <a href="../index.html#skills">Skills</a> / Embedded Linux & IPC Notes</p>
+      <p class="section-kicker">TECHNICAL NOTES · LINUX INTERNALS</p>
+      <h1>Embedded Linux & IPC Notes</h1>
+      <p class="hero-intro">Quick reference covering Linux process management, IPC mechanisms, threading, U-Boot/Yocto bring-up, and device drivers from Emertxe training.</p>
+      <div class="tag-list" style="margin:20px 0 34px;"><span>Linux Internals</span><span>fork / exec / wait</span><span>Pipe & FIFO</span><span>Shared Memory</span><span>Sockets</span><span>pThreads</span><span>Yocto</span></div>
+      <div class="detail-card"><h2>Process & IPC Mechanisms</h2><ul><li>System calls: fork(), wait(), exec(), dup2(), pipe().</li><li>IPC: unnamed Pipes, named FIFOs, Shared Memory, and Signals.</li><li>Concurrency & Networking: pThreads multi-threading and TCP/UDP socket programming.</li></ul></div>
+<div class="detail-card"><h2>Embedded Linux Bring-Up</h2><ul><li>U-Boot and Linux bring-up on Emertxe ARM board.</li><li>Yocto Project basics: layers, recipes, metadata, and building custom Linux images.</li><li>Device Drivers fundamentals.</li></ul></div>
+
+      <div class="hero-actions">
+        <a class="button button-secondary" href="../index.html#skills">← Back to Skills</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="../index.html"><span class="brand-mark">T<span>.</span></span><span>TEJAS DN</span></a>
+      <span>Designed &amp; built with curiosity.</span>
+      <span>© <span id="year"></span> Tejas DN</span>
+    </div>
+  </footer>
+  <script src="../script.js"></script>
+</body>
+</html>

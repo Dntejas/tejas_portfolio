@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Washing Machine Simulation | Tejas DN</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+  <script>document.documentElement.dataset.theme = localStorage.getItem('tejas-theme') || 'dark';</script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="../index.html"><span class="brand-mark">T<span>.</span></span><span>TEJAS DN</span></a>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#skills">Skills</a>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#contact">Contact</a>
+        <button type="button" class="theme-toggle" id="themeToggle"><span class="theme-icon">☼</span><span class="theme-label">Light mode</span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="section">
+    <div class="container detail-page">
+      <p class="breadcrumb"><a href="../index.html">Home</a> / <a href="../index.html#projects">Projects</a> / Washing Machine Simulation</p>
+      <p class="section-kicker">PROJECT · 03 · EMERTXE</p>
+      <h1>Washing Machine Simulation</h1>
+      <p class="hero-intro">PICSimLab-based embedded simulation modeling drum, motor, water inlet, drainage, and dynamic washing cycles.</p>
+      <div class="tag-list" style="margin:20px 0 34px;"><span>Embedded C</span><span>PICSimLab</span><span>PIC MCU</span><span>CLCD</span><span>Timers</span><span>Interrupts</span></div>
+      <div class="detail-card"><h2>Overview</h2><ul><li>Takes fabric type, load size, and soil level as inputs to dynamically select optimal wash cycle duration, water level/temperature, and detergent requirements.</li><li>Models real-world components including drum, motor, water inlet, drainage, buzzer, and live LCD monitoring.</li></ul></div>
+<div class="detail-card"><h2>Key Challenges & Learnings</h2><ul><li>Translating physical washing machine workflows into a deterministic virtual state machine.</li><li>Using hardware timers and interrupts for accurate phase timing.</li><li>Synchronizing motor control, inlet/drainage indicators, and user interface feedback in PICSimLab.</li></ul></div>
+
+      <div class="hero-actions">
+        <a class="button button-secondary" href="../index.html#projects">← Back to Projects</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="../index.html"><span class="brand-mark">T<span>.</span></span><span>TEJAS DN</span></a>
+      <span>Designed &amp; built with curiosity.</span>
+      <span>© <span id="year"></span> Tejas DN</span>
+    </div>
+  </footer>
+  <script src="../script.js"></script>
+</body>
+</html>

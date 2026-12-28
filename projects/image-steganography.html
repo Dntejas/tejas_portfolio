@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Steganography (LSB) | Tejas DN</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+  <script>document.documentElement.dataset.theme = localStorage.getItem('tejas-theme') || 'dark';</script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="../index.html"><span class="brand-mark">T<span>.</span></span><span>TEJAS DN</span></a>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#skills">Skills</a>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#contact">Contact</a>
+        <button type="button" class="theme-toggle" id="themeToggle"><span class="theme-icon">☼</span><span class="theme-label">Light mode</span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="section">
+    <div class="container detail-page">
+      <p class="breadcrumb"><a href="../index.html">Home</a> / <a href="../index.html#projects">Projects</a> / Image Steganography (LSB)</p>
+      <p class="section-kicker">PROJECT · 07 · EMERTXE</p>
+      <h1>Image Steganography (LSB)</h1>
+      <p class="hero-intro">Hides and retrieves secret text files inside BMP images using Least Significant Bit (LSB) encoding and decoding.</p>
+      <div class="tag-list" style="margin:20px 0 34px;"><span>Embedded C</span><span>Bitwise Operations</span><span>BMP Format</span><span>File I/O</span><span>CLI Arguments</span></div>
+      <div class="detail-card"><h2>Overview</h2><ul><li>Encodes the length of the secret text followed by the text bits into the LSB of BMP pixel bytes without visibly altering the original image.</li><li>Decodes the header length and reconstructs the secret message bit by bit.</li></ul></div>
+<div class="detail-card"><h2>Key Challenges & Learnings</h2><ul><li>Understanding BMP headers, pixel offsets, and image capacity constraints.</li><li>Performing precise bitwise masking/shifting to preserve image properties during encode/decode.</li></ul></div>
+
+      <div class="hero-actions">
+        <a class="button button-secondary" href="../index.html#projects">← Back to Projects</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="../index.html"><span class="brand-mark">T<span>.</span></span><span>TEJAS DN</span></a>
+      <span>Designed &amp; built with curiosity.</span>
+      <span>© <span id="year"></span> Tejas DN</span>
+    </div>
+  </footer>
+  <script src="../script.js"></script>
+</body>
+</html>

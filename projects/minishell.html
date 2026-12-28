@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Linux Mini Shell | Tejas DN</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../style.css" />
+  <script>document.documentElement.dataset.theme = localStorage.getItem('tejas-theme') || 'dark';</script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="../index.html"><span class="brand-mark">T<span>.</span></span><span>TEJAS DN</span></a>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#skills">Skills</a>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#contact">Contact</a>
+        <button type="button" class="theme-toggle" id="themeToggle"><span class="theme-icon">☼</span><span class="theme-label">Light mode</span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="section">
+    <div class="container detail-page">
+      <p class="breadcrumb"><a href="../index.html">Home</a> / <a href="../index.html#projects">Projects</a> / Linux Mini Shell</p>
+      <p class="section-kicker">PROJECT · 02 · EMERTXE</p>
+      <h1>Linux Mini Shell</h1>
+      <p class="hero-intro">BASH-like command-line interpreter built in C using Linux kernel system calls, IPC mechanisms, pipes, redirection, and signal handling.</p>
+      <div class="tag-list" style="margin:20px 0 34px;"><span>C</span><span>Linux System Calls</span><span>fork / exec / wait</span><span>pipe / dup2</span><span>Signals</span><span>IPC</span></div>
+      <div class="detail-card"><h2>Overview</h2><ul><li>Replicates core UNIX/BASH shell behavior including command parsing, argument handling, pipelines (|), I/O redirection (<, >), and background jobs (&).</li><li>Executes built-in commands (such as cd and exit) directly in the shell process.</li></ul></div>
+<div class="detail-card"><h2>Key Challenges & Learnings</h2><ul><li>Managing process lifecycles with fork(), exec(), and wait() and avoiding zombie processes.</li><li>Coordinating file descriptors across pipes and redirection with dup2() and pipe().</li><li>Handling keyboard signals (e.g., Ctrl+C) cleanly without terminating the shell loop.</li></ul></div>
+
+      <div class="hero-actions">
+        <a class="button button-secondary" href="../index.html#projects">← Back to Projects</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="../index.html"><span class="brand-mark">T<span>.</span></span><span>TEJAS DN</span></a>
+      <span>Designed &amp; built with curiosity.</span>
+      <span>© <span id="year"></span> Tejas DN</span>
+    </div>
+  </footer>
+  <script src="../script.js"></script>
+</body>
+</html>
